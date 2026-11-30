@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muhammad Ibrahim — Portfolio</title>
+<style>
+:root{--bg:#04050d;--ink:#eef1ff;--dim:#d3d9f2;--glow:#7fd6ff;--ember:#ff9a5c;--line:rgba(160,180,255,.22);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Syne","Segoe UI",system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0}
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:18px 28px}
+nav b{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:22px;letter-spacing:.02em}
+nav div{display:flex;gap:22px}
+nav a{color:var(--dim);text-decoration:none;font-size:14px}
+nav a:hover,nav a:focus-visible{color:var(--ink);outline:none;text-decoration:underline}
+section{position:relative;z-index:2;min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:100px 7vw;max-width:1100px}
+h1{font-family:"Fraunces",Georgia,serif;font-weight:300;font-size:clamp(46px,9vw,118px);line-height:.95;margin:0 0 22px;letter-spacing:-.02em;text-shadow:0 0 40px rgba(127,214,255,.35)}
+h2{font-family:"Fraunces",Georgia,serif;font-weight:400;font-size:clamp(32px,5vw,56px);margin:0 0 16px}
+p{color:var(--dim);line-height:1.7;max-width:52ch;font-size:19px;text-shadow:0 1px 8px #000}
+.btn{display:inline-block;margin-top:18px;padding:13px 24px;border:1px solid var(--glow);color:var(--ink);border-radius:40px;text-decoration:none;backdrop-filter:blur(8px);background:rgba(127,214,255,.08);transition:background .3s,transform .3s;width:max-content}
+.btn:hover,.btn:focus-visible{background:rgba(127,214,255,.25);transform:translateY(-2px);outline:none}
+.panel{backdrop-filter:blur(10px);background:rgba(6,8,24,.82);border:1px solid var(--line);border-radius:18px;padding:22px 26px;margin:10px 0;max-width:560px}
+.panel h3{margin:0 0 8px;font-size:22px;font-weight:600}
+.panel p{margin:0;font-size:17px}
+.panel small{display:block;margin-top:8px;color:var(--ember);font-size:15px}
+.time{position:fixed;right:22px;bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:5;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:rgba(8,10,28,.6);backdrop-filter:blur(10px);font-size:13px;color:var(--dim);display:flex;flex-direction:column;gap:6px}
+.time input{width:150px;accent-color:#7fd6ff}
+.time span{color:var(--ink)}
+@media(max-width:600px){nav div{gap:12px}nav a{font-size:12px}.time{left:16px;right:16px}.time input{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;max-width:560px;margin-bottom:12px}.chips span{padding:9px 18px;border:1px solid var(--glow);border-radius:30px;background:rgba(127,214,255,.08);backdrop-filter:blur(8px);font-size:15px}
+</style>
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+<nav><b>Muhammad Ibrahim</b><div><a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
+
+<section id="home">
+  <h1>Hi, I’m<br>Muhammad Ibrahim.</h1>
+  <p>I am a BSCS student and an aspiring web developer. I like to learn programming and build things that people can use. Scroll down to travel through space and see my portfolio.</p>
+  <a class="btn" href="#about">Read about me</a>
+</section>
+
+<section id="about">
+  <h2>About me</h2>
+  <p>My name is Muhammad Ibrahim. I started my BS in Computer Science in 2026. I want to become a good software and web developer.</p>
+  <p>I enjoy solving problems with code. I am learning Java, C++ and Python, and I am building my skills in web development. I always try to learn something new every day.</p>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="panel"><h3>BS Computer Science</h3><p>Duration: 2026 – 2030<br>Roll number: 2602957</p></div>
+  <div class="panel"><h3>Current course</h3><p>ICT (Information and Communication Technology)<br>Teacher: Asim Ali Fayyaz</p></div>
+</section>
+
+<section id="skills">
+  <h2>My skills</h2>
+  <div class="chips"><span>Web Development</span><span>Java</span><span>C++</span><span>Python</span></div>
+  <div class="panel"><h3>What I am learning</h3><p>Building websites, writing clean code and solving programming problems step by step.</p></div>
+</section>
+
+<section id="projects">
+  <h2>My projects</h2>
+  <div class="panel"><h3>This portfolio</h3><p>A 3D space website. When you scroll, the camera moves through space. The time slider changes the speed of the planets.</p><small>HTML, CSS, JavaScript, Three.js</small></div>
+  <div class="panel"><h3>Web development practice</h3><p>I am practising how to build simple web pages.</p><small>Coming soon</small></div>
+  <div class="panel"><h3>Programming practice</h3><p>I am practising problems in Java, C++ and Python.</p><small>Coming soon</small></div>
+</section>
+
+<section id="contact">
+  <h2>Contact me</h2>
+  <p>You can send me an email at any time.</p>
+  <a class="btn" href="mailto:muhammadibrahim321@gmail.com">muhammadibrahim321@gmail.com</a>
+  <div class="panel"><p>Submitted by: Muhammad Ibrahim (Roll No. 2602957)<br>Submitted to: Asim Ali Fayyaz<br>Course: ICT · Program: BSCS 2026–2030</p></div>
+</section>
+
+<div class="time"><label for="t">Time flow: <span id="tv">1.0×</span></label><input id="t" type="range" min="-3" max="8" step="0.1" value="1"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+var cv=document.getElementById('c');
+var R=new THREE.WebGLRenderer({canvas:cv,antialias:true});
+R.setPixelRatio(Math.min(devicePixelRatio,2));
+var S=new THREE.Scene();S.fog=new THREE.FogExp2(0x04050d,.004);
+var C=new THREE.PerspectiveCamera(60,1,.1,1200);
+function size(){R.setSize(innerWidth,innerHeight);C.aspect=innerWidth/innerHeight;C.updateProjectionMatrix();}
+addEventListener('resize',size);size();
+
+// lights
+S.add(new THREE.AmbientLight(0x334466,.7));
+var sun=new THREE.PointLight(0xffe2b0,2.2,0,1.2);sun.position.set(-30,18,30);S.add(sun);
+
+// glow sprite
+function glowTex(c1,c2){var k=document.createElement('canvas');k.width=k.height=128;var x=k.getContext('2d');var g=x.createRadialGradient(64,64,0,64,64,64);g.addColorStop(0,c1);g.addColorStop(.3,c2);g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.fillRect(0,0,128,128);return new THREE.CanvasTexture(k);}
+var sunSprite=new THREE.Sprite(new THREE.SpriteMaterial({map:glowTex('rgba(255,250,230,1)','rgba(255,170,90,.45)'),blending:THREE.AdditiveBlending,depthWrite:false}));
+sunSprite.scale.set(46,46,1);sunSprite.position.copy(sun.position);S.add(sunSprite);
+
+// stars
+var N=5000,sp=new Float32Array(N*3),sc=new Float32Array(N*3);
+for(var i=0;i<N;i++){var r=60+Math.random()*500,th=Math.random()*6.283,ph=Math.acos(2*Math.random()-1);
+sp[i*3]=r*Math.sin(ph)*Math.cos(th);sp[i*3+1]=r*Math.sin(ph)*Math.sin(th)*.8;sp[i*3+2]=r*Math.cos(ph)-90;
+var c=new THREE.Color().setHSL(.55+Math.random()*.2,.5,.7+Math.random()*.3);sc[i*3]=c.r;sc[i*3+1]=c.g;sc[i*3+2]=c.b;}
+var sg=new THREE.BufferGeometry();sg.setAttribute('position',new THREE.BufferAttribute(sp,3));sg.setAttribute('color',new THREE.BufferAttribute(sc,3));
+var stars=new THREE.Points(sg,new THREE.PointsMaterial({size:1.3,vertexColors:true,sizeAttenuation:true,transparent:true,opacity:.9,depthWrite:false}));S.add(stars);
+
+// nebula dust
+var D=1400,dp=new Float32Array(D*3),dc=new Float32Array(D*3);
+for(var j=0;j<D;j++){var z=-Math.random()*190;dp[j*3]=(Math.random()-.5)*110+Math.sin(z*.04)*18;dp[j*3+1]=(Math.random()-.5)*50;dp[j*3+2]=z;
+var cc=new THREE.Color().setHSL(Math.random()<.5?.75:.55,.8,.5);dc[j*3]=cc.r;dc[j*3+1]=cc.g;dc[j*3+2]=cc.b;}
+var dg=new THREE.BufferGeometry();dg.setAttribute('position',new THREE.BufferAttribute(dp,3));dg.setAttribute('color',new THREE.BufferAttribute(dc,3));
+var dust=new THREE.Points(dg,new THREE.PointsMaterial({size:3.2,map:glowTex('rgba(255,255,255,.5)','rgba(255,255,255,.12)'),vertexColors:true,transparent:true,opacity:.35,blending:THREE.AdditiveBlending,depthWrite:false}));S.add(dust);
+
+// procedural planet texture
+function planetTex(cols,bands){var k=document.createElement('canvas');k.width=512;k.height=256;var x=k.getContext('2d');
+var g=x.createLinearGradient(0,0,0,256);cols.forEach(function(c,i){g.addColorStop(i/(cols.length-1),c);});x.fillStyle=g;x.fillRect(0,0,512,256);
+for(var i=0;i<bands*6;i++){x.globalAlpha=.08+Math.random()*.12;x.fillStyle=Math.random()<.5?'#000':'#fff';var y=Math.random()*256;x.fillRect(0,y,512,2+Math.random()*14);}
+for(var m=0;m<90;m++){x.globalAlpha=.07;x.fillStyle=Math.random()<.5?'#fff':'#000';x.beginPath();x.arc(Math.random()*512,Math.random()*256,4+Math.random()*28,0,6.283);x.fill();}
+return new THREE.CanvasTexture(k);}
+function atmos(r,col){return new THREE.Mesh(new THREE.SphereGeometry(r*1.12,48,48),new THREE.ShaderMaterial({transparent:true,side:THREE.BackSide,blending:THREE.AdditiveBlending,depthWrite:false,
+uniforms:{c:{value:new THREE.Color(col)}},
+vertexShader:'varying vec3 n;void main(){n=normalize(normalMatrix*normal);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+fragmentShader:'uniform vec3 c;varying vec3 n;void main(){float i=pow(.72-dot(n,vec3(0,0,1.)),3.);gl_FragColor=vec4(c,1.)*i*1.6;}'}));}
+
+// planet A (gas giant with rings + moon)
+var A=new THREE.Group();A.position.set(6,0,0);S.add(A);
+var pa=new THREE.Mesh(new THREE.SphereGeometry(3.2,64,64),new THREE.MeshStandardMaterial({map:planetTex(['#2a3b8f','#7a5bd6','#e08fb8','#f4c58a','#8a5bd6','#1f2c70'],8),roughness:.85}));
+A.add(pa);A.add(atmos(3.2,0x8fa8ff));
+var ringGeo=new THREE.RingGeometry(4.6,7.4,128);
+var pos=ringGeo.attributes.position,uv=ringGeo.attributes.uv,v3=new THREE.Vector3();
+for(var q=0;q<pos.count;q++){v3.fromBufferAttribute(pos,q);uv.setXY(q,(v3.length()-4.6)/2.8,.5);}
+var rk=document.createElement('canvas');rk.width=256;rk.height=4;var rx=rk.getContext('2d');var rg=rx.createLinearGradient(0,0,256,0);
+rg.addColorStop(0,'rgba(255,230,200,0)');rg.addColorStop(.1,'rgba(255,225,190,.85)');rg.addColorStop(.35,'rgba(200,170,150,.3)');rg.addColorStop(.5,'rgba(255,220,180,.8)');rg.addColorStop(.8,'rgba(170,150,190,.45)');rg.addColorStop(1,'rgba(255,255,255,0)');
+rx.fillStyle=rg;rx.fillRect(0,0,256,4);
+var ring=new THREE.Mesh(ringGeo,new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(rk),side:THREE.DoubleSide,transparent:true,depthWrite:false}));
+ring.rotation.x=Math.PI/2.2;ring.rotation.y=.2;A.add(ring);
+var moonPivot=new THREE.Group();A.add(moonPivot);
+var moon=new THREE.Mesh(new THREE.SphereGeometry(.65,32,32),new THREE.MeshStandardMaterial({map:planetTex(['#aaa','#777','#bbb'],3),roughness:1}));moon.position.set(9.5,1.2,0);moonPivot.add(moon);
+
+// asteroid belt
+var AC=500,ast=new THREE.InstancedMesh(new THREE.IcosahedronGeometry(.18,0),new THREE.MeshStandardMaterial({color:0x8a8294,roughness:1,flatShading:true}),AC);
+var dummy=new THREE.Object3D(),ad=[];
+for(var a=0;a<AC;a++){var ang=Math.random()*6.283,rad=11+Math.random()*3.5;ad.push({ang:ang,rad:rad,y:(Math.random()-.5)*1.4,s:.4+Math.random()*1.8,sp:.05+Math.random()*.08,rx:Math.random()*6,ry:Math.random()*6});}
+A.add(ast);
+
+// space station (wireframe + solid)
+var ST=new THREE.Group();ST.position.set(-8,2,-45);S.add(ST);
+var hub=new THREE.Mesh(new THREE.IcosahedronGeometry(2.2,1),new THREE.MeshStandardMaterial({color:0x9fb4d8,metalness:.8,roughness:.25,flatShading:true}));ST.add(hub);
+var wire=new THREE.Mesh(new THREE.IcosahedronGeometry(3.4,1),new THREE.MeshBasicMaterial({color:0x7fd6ff,wireframe:true,transparent:true,opacity:.45}));ST.add(wire);
+var t1=new THREE.Mesh(new THREE.TorusGeometry(5.5,.18,16,100),new THREE.MeshStandardMaterial({color:0xffb27a,emissive:0x552200,metalness:.7,roughness:.3}));ST.add(t1);
+var t2=t1.clone();t2.scale.set(.8,.8,.8);ST.add(t2);
+var knot=new THREE.Mesh(new THREE.TorusKnotGeometry(1,.25,120,16),new THREE.MeshStandardMaterial({color:0xffffff,emissive:0x2266ff,emissiveIntensity:.8,metalness:.5,roughness:.2}));ST.add(knot);
+var stl=new THREE.PointLight(0x7fd6ff,2,30);ST.add(stl);
+
+// planet B (ice world)
+var B=new THREE.Group();B.position.set(10,-3,-95);S.add(B);
+var pb=new THREE.Mesh(new THREE.SphereGeometry(4.5,64,64),new THREE.MeshStandardMaterial({map:planetTex(['#d9f6ff','#79d4e8','#2aa0c0','#bdf0ff','#ffffff'],5),roughness:.5}));B.add(pb);B.add(atmos(4.5,0x7fe6ff));
+var cloud=new THREE.Mesh(new THREE.SphereGeometry(4.62,48,48),new THREE.MeshStandardMaterial({map:planetTex(['#fff','#cfe','#fff'],10),transparent:true,opacity:.25,depthWrite:false}));B.add(cloud);
+
+// wormhole
+var W=new THREE.Group();W.position.set(0,0,-150);S.add(W);
+var rings=[];
+for(var w=0;w<14;w++){var m=new THREE.Mesh(new THREE.TorusGeometry(2+w*.9,.05+w*.012,12,120),new THREE.MeshBasicMaterial({color:new THREE.Color().setHSL(.6+w*.025,.9,.6),transparent:true,opacity:.85-w*.04,blending:THREE.AdditiveBlending,depthWrite:false}));m.position.z=-w*.9;W.add(m);rings.push(m);}
+var core=new THREE.Sprite(new THREE.SpriteMaterial({map:glowTex('rgba(255,255,255,1)','rgba(130,90,255,.5)'),blending:THREE.AdditiveBlending,depthWrite:false}));core.scale.set(14,14,1);W.add(core);
+
+// camera path
+var keys=[
+{p:new THREE.Vector3(0,1.5,17),l:new THREE.Vector3(5,0,0)},
+{p:new THREE.Vector3(-9,4,-22),l:new THREE.Vector3(-8,2,-45)},
+{p:new THREE.Vector3(2,1,-76),l:new THREE.Vector3(9,-2.5,-95)},
+{p:new THREE.Vector3(0,0,-128),l:new THREE.Vector3(0,0,-150)}];
+var camP=keys[0].p.clone(),camL=keys[0].l.clone(),prog=0,tp=0,mx=0,my=0,tmx=0,tmy=0;
+addEventListener('scroll',function(){var m=document.documentElement.scrollHeight-innerHeight;tp=m>0?scrollY/m:0;});
+addEventListener('pointermove',function(e){tmx=(e.clientX/innerWidth-.5)*2;tmy=(e.clientY/innerHeight-.5)*2;});
+
+var speed=1,sl=document.getElementById('t'),tv=document.getElementById('tv');
+sl.addEventListener('input',function(){speed=parseFloat(sl.value);tv.textContent=speed.toFixed(1)+'×';});
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduce){speed=.2;sl.value=.2;tv.textContent='0.2×';}
+
+var clock=new THREE.Clock(),T=0,tmpP=new THREE.Vector3(),tmpL=new THREE.Vector3();
+function ease(x){return x*x*(3-2*x);}
+function loop(){
+ requestAnimationFrame(loop);
+ var dt=Math.min(clock.getDelta(),.05);T+=dt*speed;
+ // the 4th dimension: every orbit and spin is a function of T
+ pa.rotation.y=T*.25;ring.rotation.z=T*.05;moonPivot.rotation.y=T*.6;moon.rotation.y=T*.3;A.position.y=Math.sin(T*.4)*.4;
+ for(var i=0;i<AC;i++){var o=ad[i],an=o.ang+T*o.sp;dummy.position.set(Math.cos(an)*o.rad,o.y,Math.sin(an)*o.rad);dummy.rotation.set(o.rx+T*.5,o.ry+T*.4,0);dummy.scale.setScalar(o.s);dummy.updateMatrix();ast.setMatrixAt(i,dummy.matrix);}
+ ast.instanceMatrix.needsUpdate=true;
+ hub.rotation.y=T*.4;wire.rotation.set(T*.2,-T*.3,0);t1.rotation.set(T*.5,T*.2,0);t2.rotation.set(-T*.3,T*.6,1);knot.rotation.set(T*.7,T*.5,0);ST.position.y=2+Math.sin(T*.5)*.6;
+ pb.rotation.y=T*.18;cloud.rotation.y=T*.26;
+ for(var r=0;r<rings.length;r++){rings[r].rotation.z=T*(.3+r*.05)*(r%2?1:-1);rings[r].scale.setScalar(1+Math.sin(T*1.5-r*.5)*.06);}
+ stars.rotation.y=T*.004;dust.rotation.z=T*.01;sunSprite.material.rotation=T*.05;
+ // camera
+ prog+=(tp-prog)*Math.min(1,dt*3);
+ var f=prog*(keys.length-1),k=Math.min(Math.floor(f),keys.length-2),u=ease(f-k);
+ tmpP.lerpVectors(keys[k].p,keys[k+1].p,u);tmpL.lerpVectors(keys[k].l,keys[k+1].l,u);
+ mx+=(tmx-mx)*dt*3;my+=(tmy-my)*dt*3;
+ tmpP.x+=mx*1.8;tmpP.y+=-my*1.2+Math.sin(T*.3)*.2;
+ C.position.copy(tmpP);C.lookAt(tmpL);
+ R.render(S,C);
+}
+loop();
+})();
+</script>
+</body>
+</html>
